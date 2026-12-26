@@ -230,3 +230,12 @@ All rights reserved © 2024-2026 Shruhh.Inc
 *If you enjoy Shruhh Music, give this repo a ⭐*
 
 </div>
+
+<!-- GREENPULSE:START -->
+### Project Pulse
+- Refresh README and API docs to reflect the new offline cache strategy.  
+- Expand unit‑test coverage for streaming edge cases and add CI lint checks.  
+- Audit third‑party libraries for security updates and prune unused dependencies.  
+
+*Updated on Dec 26, 2026*
+<!-- GREENPULSE:END -->
