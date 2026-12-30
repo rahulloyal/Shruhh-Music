@@ -233,9 +233,13 @@ All rights reserved © 2024-2026 Shruhh.Inc
 
 <!-- GREENPULSE:START -->
 ### Project Pulse
-- Refresh README and API docs to reflect the new offline cache strategy.  
-- Expand unit‑test coverage for streaming edge cases and add CI lint checks.  
-- Audit third‑party libraries for security updates and prune unused dependencies.  
+Shruhh Music delivers ad‑free streaming with smooth offline playback. Built for maintainability, the codebase follows clear conventions and reliable error handling. Quick start:
 
-*Updated on Dec 26, 2026*
+- **Live demo:** https://shruhhmusic.pages.dev/
+- **Features:** ad‑free, offline mode, responsive UI
+- **Tech:** plain JavaScript/HTML/CSS (no heavy frameworks)
+
+Contributions welcome; see `CONTRIBUTING.md` for guidelines.
+
+*Updated on Dec 30 2026*
 <!-- GREENPULSE:END -->
